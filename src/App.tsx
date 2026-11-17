@@ -108,7 +108,7 @@ export default function App() {
               </div>
 
               <h3 className="text-base sm:text-lg font-bold text-slate-100 mt-8 mb-4">
-                天氣與山域判讀：台灣山岳分級與風險解析
+                台灣山岳分級與風險解析
               </h3>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -353,7 +353,7 @@ export default function App() {
 
               <div className="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-4">
                 <p>
-                  統計歷年山區迷途與求援案例，大部分初學者的事故並非源自不可抗力的天災，而是源於可以預先避免的認知盲點。認清這些常見陷阱，是保護自己的關鍵防線。
+                  依常見山區迷途與求援案例歸納，大部分初學者的事故並非源自不可抗力的天災，而是源於可以預先避免的認知盲點。認清這些常見陷阱，是保護自己的關鍵防線。
                 </p>
               </div>
 
@@ -425,9 +425,9 @@ export default function App() {
               </div>
 
               {/* 8 Step Educational Breakdown */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+              <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6 list-none p-0">
                 {HIKING_STEPS.map((step) => (
-                  <div
+                  <li
                     key={step.step}
                     className={`rounded-xl border p-4 shadow-sm transition-all ${
                       step.isFinalMilestone
@@ -463,9 +463,9 @@ export default function App() {
                         <li key={i}>{d}</li>
                       ))}
                     </ul>
-                  </div>
+                  </li>
                 ))}
-              </div>
+              </ol>
 
               <KeyPoint variant="highlight" title="流程教育真諦">
                 <strong>把完整的 8 步驟流程謹慎走過一次，其教育價值與安全積累遠比匆促走完一座名山更為深遠。</strong>
@@ -621,10 +621,67 @@ export default function App() {
               </div>
             </section>
 
+            {/* 參考資料 */}
+            <section
+              id="references"
+              className="scroll-mt-24 mb-12 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
+              aria-labelledby="references-heading"
+            >
+              <h2 id="references-heading" className="text-xl sm:text-2xl font-black text-slate-100 tracking-tight">
+                參考資料
+              </h2>
+              <p className="mt-2 text-sm text-slate-400 leading-relaxed">
+                本章提及的山區氣象與入山申請，可至以下政府官方網站查詢最新資訊：
+              </p>
+              <ul className="mt-4 space-y-2 text-sm">
+                <li>
+                  <a href="https://www.cwa.gov.tw/" target="_blank" rel="noopener" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+                    中央氣象署
+                  </a>
+                  <span className="text-slate-400">：山區天氣與降雨預報</span>
+                </li>
+                <li>
+                  <a href="https://np.cpami.gov.tw/" target="_blank" rel="noopener" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+                    國家公園署
+                  </a>
+                  <span className="text-slate-400">：國家公園入園與登山資訊</span>
+                </li>
+                <li>
+                  <a href="https://hike.taiwan.gov.tw/" target="_blank" rel="noopener" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+                    臺灣登山申請系統
+                  </a>
+                  <span className="text-slate-400">：入山、入園線上申請</span>
+                </li>
+              </ul>
+            </section>
+
             {/* ========================================================
                 SECTION 13: 本章最後的三個核心觀念 (Chapter Summary)
                ======================================================== */}
             <ChapterSummary />
+
+            {/* 延伸閱讀 */}
+            <section
+              id="further-reading"
+              className="scroll-mt-24 mb-12 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
+              aria-labelledby="further-reading-heading"
+            >
+              <h2 id="further-reading-heading" className="text-xl sm:text-2xl font-black text-slate-100 tracking-tight">
+                延伸閱讀
+              </h2>
+              <ul className="mt-4 space-y-2 text-sm">
+                <li>
+                  <a href="https://amazon-hike.com/chapter02/" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+                    下一章：第二章 登山行前規劃
+                  </a>
+                </li>
+                <li>
+                  <a href="https://amazon-hike.com/intro" className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">
+                    回到登山入門教學總覽
+                  </a>
+                </li>
+              </ul>
+            </section>
           </article>
 
           {/* Right Sidebar: Table of Contents & Study Navigation (4 Cols on Desktop) */}

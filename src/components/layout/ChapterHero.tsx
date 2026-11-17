@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, BookCheck, ShieldCheck } from 'lucide-react';
+import { Clock, BookCheck, ShieldCheck, CalendarCheck, Building2 } from 'lucide-react';
 import { CHAPTER_01_META } from '../../data/chapter01Data';
 
 export const ChapterHero: React.FC = () => {
@@ -59,6 +59,18 @@ export const ChapterHero: React.FC = () => {
             <ShieldCheck className="w-4 h-4 text-amber-400" />
             <span>
               對象導向：<strong className="text-white">{CHAPTER_01_META.targetAudience}</strong>
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5">
+            <CalendarCheck className="w-4 h-4 text-sky-400" />
+            <span>
+              最後更新：<strong className="text-white">2026-11-17</strong>
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5">
+            <Building2 className="w-4 h-4 text-purple-400" />
+            <span>
+              發布單位：<strong className="text-white">亞馬遜國家山岳協會</strong>
             </span>
           </div>
         </div>

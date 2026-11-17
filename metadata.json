@@ -1,6 +1,8 @@
 {
-  "name": "登山入門指南｜初學者登山觀念、安全與基本能力",
-  "description": "登山入門完整指南：初學者必學的登山觀念、安全原則、山岳分類、體能與判斷能力、新手常見錯誤與行前準備流程。亞馬遜國家山岳協會官方教材。",
+  "name": "登山入門指南｜初學者必讀觀念、安全與基本能力",
+  "description": "登山入門完整指南：初學者必學的登山觀念、安全原則、山岳分類、體能與判斷能力、新手常見錯誤與行前準備流程。亞馬遜國家山岳協會官方教材，強調「安全回家才是完成一次山行」。",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

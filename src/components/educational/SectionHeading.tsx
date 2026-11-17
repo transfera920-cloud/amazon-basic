@@ -27,7 +27,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
 
       <div className="flex items-center justify-between group">
         <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-100 tracking-tight flex items-center gap-3">
-          <span>{index}</span>
+          <span aria-hidden="true">{index}</span>
           <span>{title}</span>
         </h2>
 

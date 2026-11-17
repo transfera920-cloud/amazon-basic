@@ -69,7 +69,7 @@ export const Footer: React.FC = () => {
             className="inline-block hover:text-emerald-400 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500 rounded"
             aria-label="前往亞馬遜國家山岳協會主網站"
           >
-            <p className="text-xs text-slate-400">
+            <p className="text-xs text-slate-400" suppressHydrationWarning>
               © {new Date().getFullYear()}{' '}
               <span className="text-slate-300 font-medium">亞馬遜國家山岳協會</span>. 版權所有.
               登山教育普及推廣專案.
