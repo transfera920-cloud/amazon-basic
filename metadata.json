@@ -1,6 +1,6 @@
 {
-  "name": "亞馬遜國家山岳協會｜登山教育",
-  "description": "登山入門從基本觀念開始，了解登山安全、行前準備、裝備、體能、天氣與山域基本能力，建立適合初學者的登山基礎。",
+  "name": "登山入門指南｜初學者登山觀念、安全與基本能力",
+  "description": "登山入門完整指南：初學者必學的登山觀念、安全原則、山岳分類、體能與判斷能力、新手常見錯誤與行前準備流程。亞馬遜國家山岳協會官方教材。",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -15,7 +15,8 @@ export const CHAPTER_01_META: ChapterMeta = {
   title: '登山入門指南',
   subtitle: '初學者登山觀念、安全與基本能力',
   englishTitle: 'Introduction to Mountaineering: Fundamentals, Safety & Core Competencies',
-  description: '登山入門從基本觀念開始，了解登山安全、行前準備、裝備、體能、天氣與山域基本能力，建立適合初學者的登山基礎。',
+  description:
+    '登山入門完整指南：從基本觀念、山岳分類、安全原則到體能與判斷能力，幫助初學者建立正確登山思維與行前準備基礎。核心原則——登山不是只追求登頂，安全回家才是完成一次山行。',
   readingMinutes: 15,
   sectionsCount: 7,
   targetAudience: '初學者適用・自主登山者入門必讀',

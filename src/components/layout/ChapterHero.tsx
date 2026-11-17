@@ -27,11 +27,18 @@ export const ChapterHero: React.FC = () => {
           </p>
         </div>
 
-        {/* Intro Description */}
+        {/* Intro Description — keyword-rich for SEO / GEO */}
         <p className="mt-5 text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
           {CHAPTER_01_META.description}
           登山並非單純的觀光或體力消耗，而是需要充足準備、客觀自我評估、扎實技術與嚴格心理紀律的自主探險。
-          從第一步起，建立足以受用終身的正確登山思維。
+          從第一步起，建立足以受用終身的正確登山思維。本篇為
+          <a
+            href="https://amazon-hike.com/intro"
+            className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 mx-1"
+          >
+            登山入門教學
+          </a>
+          系列的第一章，建議與總覽頁一併閱讀。
         </p>
 
         {/* Metadata Info Pills */}

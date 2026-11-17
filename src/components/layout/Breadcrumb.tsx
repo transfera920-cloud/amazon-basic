@@ -14,7 +14,7 @@ interface BreadcrumbProps {
 export const Breadcrumb: React.FC<BreadcrumbProps> = ({
   items = [
     { label: '首頁', href: 'https://amazon-hike.com/' },
-    { label: '登山安全教育知識平台', href: 'https://amazon-hike.com/intro' },
+    { label: '登山入門教學', href: 'https://amazon-hike.com/intro' },
     { label: '登山入門指南', current: true },
   ],
 }) => {

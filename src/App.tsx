@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Header } from './components/layout/Header';
+import { Breadcrumb } from './components/layout/Breadcrumb';
 import { ChapterHero } from './components/layout/ChapterHero';
 import { ChapterNavigation } from './components/layout/ChapterNavigation';
 import { Footer } from './components/layout/Footer';
@@ -70,6 +71,9 @@ export default function App() {
 
       {/* Main Container */}
       <main className="flex-1 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 pt-6 pb-6 sm:pb-8">
+        {/* Breadcrumb for SEO / navigation hierarchy */}
+        <Breadcrumb />
+
         {/* Chapter 1 Hero with core philosophy banner */}
         <ChapterHero />
 
@@ -519,6 +523,105 @@ export default function App() {
             </Section>
 
             {/* ========================================================
+                FAQ Section — SEO + GEO optimized (structured answers)
+               ======================================================== */}
+            <section
+              id="faq"
+              className="scroll-mt-24 mt-10 mb-12 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
+              aria-labelledby="faq-heading"
+            >
+              <div className="mb-6 border-b border-slate-800 pb-4">
+                <span className="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase">
+                  FAQ・初學者常見問題
+                </span>
+                <h2
+                  id="faq-heading"
+                  className="mt-1 text-xl sm:text-2xl font-black text-slate-100 tracking-tight"
+                >
+                  登山入門常見問題
+                </h2>
+                <p className="mt-2 text-sm text-slate-400 leading-relaxed max-w-2xl">
+                  整理初學者最常問的核心問題，方便快速對照本章重點，也利於搜尋引擎與 AI
+                  摘要正確引用。
+                </p>
+              </div>
+
+              <div className="space-y-5">
+                <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-4 sm:p-5">
+                  <h3 className="text-base font-bold text-slate-100 mb-2">
+                    登山入門初學者該從哪裡開始？
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    初學者應先建立正確登山觀念與安全思維，了解登山與一般戶外活動的本質差異，認識山岳分類（郊山、中級山、高山、縱走），並掌握體能、技術、判斷、心理四大核心能力。建議從標示清楚的入門郊山起步，並完成完整的行前準備流程。可先閱讀本站
+                    <a
+                      href="https://amazon-hike.com/intro"
+                      className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 mx-1"
+                    >
+                      登山入門教學總覽
+                    </a>
+                    建立學習路線。
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-4 sm:p-5">
+                  <h3 className="text-base font-bold text-slate-100 mb-2">
+                    登山和一般健行或風景區活動有什麼不同？
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    一般戶外活動多在有設施、有救援、有通訊的可控環境進行；登山則常在遠離城鎮、通訊死角多、天氣劇烈多變的高風險自然山林中進行。登山者必須主動承擔規劃、體能、裝備與風險管理責任，不能依賴即時救援或「打電話叫直升機」的僥倖心態。
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-4 sm:p-5">
+                  <h3 className="text-base font-bold text-slate-100 mb-2">
+                    登山者需要具備哪些基本能力？
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    亞馬遜國家山岳協會將登山者能力歸納為四大基石：
+                    <strong className="text-slate-100">體能</strong>
+                    （持久行動與負重耐力）、
+                    <strong className="text-slate-100">技術</strong>
+                    （地圖判讀、導航、裝備操作與急救）、
+                    <strong className="text-slate-100">判斷</strong>
+                    （天候與體能臨界時的撤退決策）、
+                    <strong className="text-slate-100">心理</strong>
+                    （自律、敬畏與抵抗同儕壓力）。其中判斷力居上位樞紐地位，判斷失誤往往會讓體能與裝備瞬間失去作用。
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-4 sm:p-5">
+                  <h3 className="text-base font-bold text-slate-100 mb-2">
+                    新手常見的登山錯誤有哪些？
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    三大常見盲點：一、高估自己（以平地運動推估山區負荷）；二、過度追求登頂（忽略天候、體能與時間，忽略折返時間）；三、缺乏行前規劃（未下載離線軌跡、未查氣象、未建立留守）。多數事故源於可預先避免的認知盲點，而非不可抗力。
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-4 sm:p-5">
+                  <h3 className="text-base font-bold text-slate-100 mb-2">
+                    什麼是「安全回家才是完成一次山行」？
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    這是亞馬遜國家山岳協會的核心登山公理。登頂只代表行程走到一半，唯有全員毫髮無傷地返回登山口、踏入家門，這趟山行才真正圓滿。山永遠在那裡，在設定好的折返時間果斷撤退，比冒險登頂更值得敬重。
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-slate-800 bg-slate-950/50 p-4 sm:p-5">
+                  <h3 className="text-base font-bold text-slate-100 mb-2">
+                    第一次登山的標準準備流程是什麼？
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed">
+                    八步驟閉環：1. 選擇適合路線 2. 了解距離、高度、時間 3.
+                    裝備整備與檢查 4. 確認山區天氣 5. 建立同行與留守資訊 6.
+                    執行山行並持續觀察 7. 隨時評估與必要時折返 8.
+                    安全回家並回報留守。流程終點嚴格定義為「安全回家」，而非登頂。
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* ========================================================
                 SECTION 13: 本章最後的三個核心觀念 (Chapter Summary)
                ======================================================== */}
             <ChapterSummary />
@@ -533,11 +636,18 @@ export default function App() {
               <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4 text-xs text-slate-400 space-y-3">
                 <div className="flex items-center justify-between border-b border-slate-800 pb-2">
                   <span className="font-bold text-slate-200">認證教學體系</span>
-                  <span className="text-emerald-400 font-mono">母版 v1.0</span>
+                  <span className="text-emerald-400 font-mono">母版 v1.1</span>
                 </div>
                 <p className="leading-relaxed">
                   本頁面為<strong>亞馬遜國家山岳協會</strong>
-                  官方登山教育教材母版。全系列章節（行前規劃、裝備、地圖、氣象、急救與倫理）皆以本章視覺、SEO 與品牌規範為統一基準。
+                  官方登山教育教材。本篇為
+                  <a
+                    href="https://amazon-hike.com/intro"
+                    className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 mx-0.5"
+                  >
+                    登山入門教學
+                  </a>
+                  系列第一章，建議依總覽頁學習路線循序閱讀。
                 </p>
                 <div className="text-[11px] text-emerald-400/90 bg-emerald-950/40 p-2 rounded border border-emerald-500/20">
                   核心箴言：登山不是只追求登頂，安全回家才是完成一次山行。
