@@ -64,6 +64,7 @@ export const DecisionScenario: React.FC = () => {
         </button>
       </div>
 
+      <p className="mt-4 text-sm text-slate-300 leading-relaxed"><strong className="text-emerald-300">建議選擇 B。</strong>原因：時間已逾折返點、天候轉壞、隊員狀態下降，風險已連鎖擴大，應優先撤退。安全回家才是完成一次山行。</p>
       {/* Feedback based on selection */}
       {selectedOption === 'A' && (
         <div className="mt-4 rounded-lg border border-rose-500/50 bg-rose-950/30 p-4 text-xs sm:text-sm text-rose-200 animate-in fade-in duration-200">
