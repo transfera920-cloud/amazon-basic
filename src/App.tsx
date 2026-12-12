@@ -4,6 +4,7 @@ import { Breadcrumb } from './components/layout/Breadcrumb';
 import { ChapterHero } from './components/layout/ChapterHero';
 import { ChapterNavigation } from './components/layout/ChapterNavigation';
 import { Footer } from './components/layout/Footer';
+import { SummaryField, FaqAuthor } from './components/UpgradeSections';
 
 import { Section } from './components/educational/Section';
 import { SectionHeading } from './components/educational/SectionHeading';
@@ -76,6 +77,7 @@ export default function App() {
 
         {/* Chapter 1 Hero with core philosophy banner */}
         <ChapterHero />
+        <SummaryField />
 
         {/* Two-Column Responsive Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
@@ -527,7 +529,7 @@ export default function App() {
                ======================================================== */}
             <section
               id="faq"
-              className="scroll-mt-24 mt-10 mb-12 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
+              className="scroll-mt-24 mt-10 mb-6 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
               aria-labelledby="faq-heading"
             >
               <div className="mb-6 border-b border-slate-800 pb-4">
@@ -621,10 +623,11 @@ export default function App() {
               </div>
             </section>
 
+            <FaqAuthor />
             {/* 參考資料 */}
             <section
               id="references"
-              className="scroll-mt-24 mb-12 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
+              className="scroll-mt-24 mb-6 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
               aria-labelledby="references-heading"
             >
               <h2 id="references-heading" className="text-xl sm:text-2xl font-black text-slate-100 tracking-tight">
@@ -663,7 +666,7 @@ export default function App() {
             {/* 延伸閱讀 */}
             <section
               id="further-reading"
-              className="scroll-mt-24 mb-12 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
+              className="scroll-mt-24 mb-6 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8"
               aria-labelledby="further-reading-heading"
             >
               <h2 id="further-reading-heading" className="text-xl sm:text-2xl font-black text-slate-100 tracking-tight">

@@ -4,7 +4,7 @@ import { CHAPTER_01_META } from '../../data/chapter01Data';
 
 export const ChapterHero: React.FC = () => {
   return (
-    <section className="relative overflow-hidden rounded-2xl border border-slate-700/80 bg-gradient-to-b from-slate-900/95 via-slate-900/80 to-[#0d1b1e] p-6 sm:p-8 lg:p-12 shadow-2xl mb-12">
+    <section className="relative overflow-hidden rounded-2xl border border-slate-700/80 bg-gradient-to-b from-slate-900/95 via-slate-900/80 to-[#0d1b1e] p-6 sm:p-8 lg:p-12 shadow-2xl mb-6">
       {/* Decorative Top Mountain Vector Contour Lines */}
       <div className="absolute inset-0 pointer-events-none opacity-10" aria-hidden="true">
         <svg viewBox="0 0 1000 400" className="w-full h-full object-cover">
@@ -17,7 +17,7 @@ export const ChapterHero: React.FC = () => {
         {/* Chapter Title & H1 */}
         <div className="space-y-2">
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-100 tracking-tight leading-tight">
-            登山入門指南
+            登山入門指南｜初學者必讀觀念與安全
           </h1>
           <p className="mt-2 text-base sm:text-xl font-semibold tracking-normal text-slate-300">
             {CHAPTER_01_META.subtitle}

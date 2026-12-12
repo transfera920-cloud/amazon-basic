@@ -6,7 +6,7 @@ export const ChapterSummary: React.FC = () => {
   return (
     <section
       id="chapter-summary"
-      className="scroll-mt-24 rounded-2xl border-2 border-emerald-500/60 bg-gradient-to-b from-slate-900 via-slate-900 to-[#091517] p-6 sm:p-8 lg:p-12 shadow-2xl mb-12"
+      className="scroll-mt-24 rounded-2xl border-2 border-emerald-500/60 bg-gradient-to-b from-slate-900 via-slate-900 to-[#091517] p-6 sm:p-8 lg:p-12 shadow-2xl mb-6"
       aria-labelledby="summary-heading"
     >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-5 mb-8">

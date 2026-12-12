@@ -22,7 +22,7 @@ const CHECKLIST_ITEMS: ChecklistItem[] = [
     step: '02 數據',
     title: '掌握距離、爬升與耗時',
     question: '我是否明確查清了總里程（km）、累積爬升（m）並預留至少 2 小時安全緩衝？',
-    hint: '以每小時爬升約 250-300m 估算，切勿僅看平地時速。',
+    hint: '以每小時爬升約 250-350m 估算，切勿僅看平地時速。',
   },
   {
     id: 'chk-3',
